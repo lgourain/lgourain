@@ -14,7 +14,7 @@
 ### Quelques réalisations
 
 - **Logiciel de terrain pour un site patrimonial protégé** : techniciens et chercheurs saisissent chaque intervention avec ses photos sur place, même sans réseau, et tout se synchronise au retour au bureau.
-- **Configurateur de menuiseries utilisé par 119 magasins** : chef de projet et lead front de la refonte, séparation du monolithe en un front Vue.js et une API, sans interruption de service (Vue.js, Symfony).
+- **Configurateur de menuiseries utilisé par plus de 120 magasins** : chef de projet et lead front de la refonte, séparation du monolithe en un front Vue.js et une API, sans interruption de service (Vue.js, Symfony).
 - **Application de fouilles archéologiques** pour une école d'archéologie suisse : reprise et modernisation, 2 lots livrés au forfait (Vue 3, Quasar, Pinia, Go).
 - **Application médicale pour le sport international** : développeur front-end puis responsable de l'équipe front, utilisable sur le terrain même sans connexion (Vue 3, TypeScript).
 - **Méthode de développement assisté par l'IA** en 6 phases, avec des règles de code pour Claude Code et Copilot.
