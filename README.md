@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banniere.png" alt="Je crée votre application web métier sur mesure. Vue.js, Nuxt, TypeScript, Vite." width="100%">
+  <img width="1584" height="396" alt="Je crée et reprends les logiciels métier des PME. Maquette cliquable sous 24h ouvrées. Vue.js, Nuxt, TypeScript, Vite." src="https://github.com/user-attachments/assets/c266ac84-00ed-4910-b313-33b78ef53c9b" />
 </p>
 
 ## Bonjour, je suis Louis 👋
